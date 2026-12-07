@@ -1,0 +1,22 @@
+# Muse for Egern (iOS app + muse.ai)
+# Community endpoint references; not an official or exhaustive list.
+# https://github.com/juner922/muse-loon-rules
+# https://gist.github.com/luwa61780/8fe1ccc324e77b6511192ee684abdc93
+# Keep this rule set above broad AI rules if using a separate policy.
+domain_set:
+  # Account and service endpoints
+  - auth.meta.com
+  - graph.meta.ai
+  - hatch-api.meta.ai
+  # App and agent endpoints
+  - hatch.ecto1.ai
+  - node.hatch.one
+  - meta-agents-apps.workers.dev
+
+domain_suffix_set:
+  # Website (including auth.muse.ai) and agent connections
+  - muse.ai
+  - metaaivm.com
+  # Shared files and app content
+  - metaaiusercontent.com
+  - ecto1usercontent.com
